@@ -465,25 +465,7 @@ export default function TermsPage() {
                     <div>
                       <h3 className="font-bold text-gray-900 mb-4">بيانات التواصل</h3>
                       <div className="space-y-3">
-                        <div className="flex items-center gap-3">
-                          <span className="text-blue-500">📞</span>
-                          <div>
-                            <div className="font-semibold">الهاتف</div>
-                            <a href="tel:+201063374834" className="text-blue-600 hover:underline">
-                              01063374834
-                            </a>
-                          </div>
-                        </div>
                         
-                        <div className="flex items-center gap-3">
-                          <span className="text-green-500">💬</span>
-                          <div>
-                            <div className="font-semibold">واتساب</div>
-                            <a href="https://wa.me/201063374834" target="_blank" rel="noopener noreferrer" className="text-green-600 hover:underline">
-                              01063374834
-                            </a>
-                          </div>
-                        </div>
                         
                         <div className="flex items-center gap-3">
                           <span className="text-purple-500">📧</span>

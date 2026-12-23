@@ -55,25 +55,6 @@ export default function QuotePage() {
     }, 2000);
   };
 
-  const sendWhatsApp = () => {
-    const message = `
-مرحباً، أريد طلب عرض سعر لخدمة نقل العفش:
-
-الاسم: ${formData.name}
-الهاتف: ${formData.phone}
-المدينة: ${formData.city}
-نوع الخدمة: ${formData.service}
-من العنوان: ${formData.fromAddress}
-إلى العنوان: ${formData.toAddress}
-تاريخ النقل المطلوب: ${formData.moveDate}
-عدد الغرف: ${formData.rooms}
-تفاصيل إضافية: ${formData.details}
-    `;
-    
-    const whatsappUrl = `https://wa.me/201063374834?text=${encodeURIComponent(message)}`;
-    window.open(whatsappUrl, '_blank');
-  };
-
   if (isSubmitted) {
     return (
       <>
@@ -92,12 +73,6 @@ export default function QuotePage() {
               شكراً لكم، تم استلام طلبكم. سيتواصل معكم فريقنا خلال 30 دقيقة لتقديم عرض السعر المفصل.
             </p>
             <div className="space-y-3">
-              <button
-                onClick={sendWhatsApp}
-                className="w-full bg-green-600 hover:bg-green-700 text-white px-6 py-3 rounded-lg font-semibold"
-              >
-                إرسال التفاصيل عبر الواتساب
-              </button>
               <a
                 href="/contact"
                 className="block w-full bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold text-center"
@@ -404,28 +379,6 @@ export default function QuotePage() {
                   </div>
                 </div>
 
-                <div className="bg-blue-600 text-white rounded-2xl p-8">
-                  <h3 className="text-xl font-bold mb-4">تحتاج مساعدة فورية؟</h3>
-                  <p className="mb-6 opacity-90">
-                    تواصل معنا مباشرة عبر الهاتف أو الواتساب للحصول على رد فوري
-                  </p>
-                  <div className="space-y-3">
-                    <a
-                      href="tel:+201063374834"
-                      className="block bg-white text-blue-600 px-4 py-3 rounded-lg font-semibold text-center hover:bg-gray-50 transition-colors"
-                    >
-                      📞 01063374834
-                    </a>
-                    <a
-                      href="https://wa.me/201063374834?text=مرحباً، أريد طلب عرض سعر لنقل العفش"
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="block bg-green-500 hover:bg-green-600 text-white px-4 py-3 rounded-lg font-semibold text-center transition-colors"
-                    >
-                      💬 واتساب مباشر
-                    </a>
-                  </div>
-                </div>
 
                 <div className="relative">
                   <Image

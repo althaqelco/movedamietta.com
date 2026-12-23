@@ -57,20 +57,6 @@ export default function DamiettaPackingService({ jsonLd, serviceImages }: Packin
                 نقدم خدمة تغليف العفش الأكثر احترافية في دمياط باستخدام أفضل المواد والتقنيات الحديثة لحماية أثاثك أثناء النقل.
               </p>
               
-              <div className="flex flex-wrap justify-center gap-4">
-                <a
-                  href="tel:+201063374834"
-                  className="bg-yellow-600 hover:bg-yellow-700 text-white px-8 py-3 rounded-lg font-bold text-lg transition-colors"
-                >
-                  اتصل للحجز: 057-234-5678
-                </a>
-                <a
-                  href="https://wa.me/201063374834"
-                  className="bg-green-500 hover:bg-green-600 text-white px-8 py-3 rounded-lg font-bold text-lg transition-colors"
-                >
-                  واتساب مباشر
-                </a>
-              </div>
             </div>
           </div>
         </section>
@@ -279,20 +265,6 @@ export default function DamiettaPackingService({ jsonLd, serviceImages }: Packin
               اتصل بنا الآن واحصل على أفضل خدمة تغليف عفش في دمياط
             </p>
             
-            <div className="flex flex-wrap justify-center gap-4">
-              <a
-                href="tel:+201063374834"
-                className="bg-white hover:bg-gray-100 text-green-600 px-8 py-4 rounded-lg font-bold text-xl transition-colors"
-              >
-                اتصل: 057-234-5678
-              </a>
-              <a
-                href="https://wa.me/201063374834?text=أريد%20خدمة%20تغليف%20عفش%20في%20دمياط"
-                className="bg-yellow-500 hover:bg-yellow-600 text-white px-8 py-4 rounded-lg font-bold text-xl transition-colors"
-              >
-                واتساب للتغليف
-              </a>
-            </div>
           </div>
         </section>
       </div>

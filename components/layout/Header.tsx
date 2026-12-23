@@ -45,26 +45,6 @@ export default function Header() {
       <div className="bg-blue-600 text-white py-2 lg:py-3">
         <div className="container mx-auto px-4">
           <div className="flex justify-between items-center text-sm">
-            <div className="flex items-center space-x-3 space-x-reverse">
-              <a 
-                href="tel:+201063374834" 
-                className="flex items-center space-x-2 space-x-reverse hover:text-blue-200 transition-colors"
-                aria-label="اتصل بنا"
-              >
-                <span className="text-lg">📞</span>
-                <span className="hidden sm:inline">0106-337-4834</span>
-              </a>
-              <a 
-                href="https://wa.me/201063374834" 
-                target="_blank"
-                rel="noopener noreferrer"
-                className="flex items-center space-x-2 space-x-reverse hover:text-green-200 transition-colors"
-                aria-label="واتساب"
-              >
-                <span className="text-lg">💬</span>
-                <span className="hidden sm:inline">واتساب</span>
-              </a>
-            </div>
             <div className="hidden md:block text-sm">
               <span>خدمة 24/7 - نقل آمن ومحترف</span>
             </div>
@@ -148,13 +128,6 @@ export default function Header() {
 
           {/* أزرار العمل المبسطة */}
           <div className="hidden md:flex items-center space-x-3 space-x-reverse">
-            <a
-              href="tel:+201063374834"
-              className="bg-green-600 hover:bg-green-700 text-white px-4 py-2.5 rounded-xl font-semibold transition-all hover:scale-105 shadow-md text-sm"
-              aria-label="اتصل الآن"
-            >
-              📞 اتصل الآن
-            </a>
             <Link
               href="/quote"
               className="bg-blue-600 hover:bg-blue-700 text-white px-4 py-2.5 rounded-xl font-semibold transition-all hover:scale-105 shadow-md text-sm"
@@ -234,14 +207,6 @@ export default function Header() {
 
               {/* أزرار العمل للموبايل مع touch optimization */}
               <div className="border-t border-gray-200 pt-4 mt-4 space-y-3">
-                <a
-                  href="tel:+201063374834"
-                  className="mobile-tap-target flex items-center justify-center space-x-2 space-x-reverse bg-green-600 hover:bg-green-700 active:bg-green-800 text-white px-4 py-4 rounded-xl font-bold transition-all shadow-lg hover:shadow-xl active:scale-95"
-                  style={{ touchAction: 'manipulation' }}
-                >
-                  <span className="text-xl">📞</span>
-                  <span>اتصل الآن</span>
-                </a>
                 <Link
                   href="/quote"
                   className="mobile-tap-target flex items-center justify-center space-x-2 space-x-reverse bg-blue-600 hover:bg-blue-700 active:bg-blue-800 text-white px-4 py-4 rounded-xl font-bold transition-all shadow-lg hover:shadow-xl active:scale-95"

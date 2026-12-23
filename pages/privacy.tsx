@@ -285,7 +285,7 @@ export default function PrivacyPage() {
 
                 <div className="mt-6 p-4 bg-gray-50 rounded-lg">
                   <p className="text-sm text-gray-600">
-                    <strong>لممارسة هذه الحقوق:</strong> تواصلوا معنا على info@movedamietta.com أو الهاتف 01063374834
+                    <strong>لممارسة هذه الحقوق:</strong> تواصلوا معنا على info@movedamietta.com
                   </p>
                 </div>
               </div>
@@ -385,19 +385,9 @@ export default function PrivacyPage() {
                       <h3 className="font-semibold text-gray-900 mb-3">معلومات التواصل</h3>
                       <div className="space-y-2 text-sm">
                         <p className="flex items-center gap-2">
-                          <span>📞</span>
-                          <strong>الهاتف:</strong> 
-                          <a href="tel:+201063374834" className="text-blue-600 hover:underline">01063374834</a>
-                        </p>
-                        <p className="flex items-center gap-2">
                           <span>📧</span>
                           <strong>البريد الإلكتروني:</strong> 
                           <a href="mailto:info@movedamietta.com" className="text-blue-600 hover:underline">info@movedamietta.com</a>
-                        </p>
-                        <p className="flex items-center gap-2">
-                          <span>💬</span>
-                          <strong>الواتساب:</strong> 
-                          <a href="https://wa.me/201063374834" className="text-green-600 hover:underline">01063374834</a>
                         </p>
                       </div>
                     </div>

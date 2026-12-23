@@ -57,20 +57,6 @@ export default function NewDamiettaCraneService({ jsonLd, serviceImages }: Crane
                 أفضل خدمة ونش رفع الأثاث في دمياط الجديدة بأحدث المعدات وأعلى معايير الأمان للمجمعات والأبراج السكنية الحديثة.
               </p>
               
-              <div className="flex flex-wrap justify-center gap-4">
-                <a
-                  href="tel:+201063374834"
-                  className="bg-red-600 hover:bg-red-700 text-white px-8 py-3 rounded-lg font-bold text-lg transition-colors"
-                >
-                  طوارئ ونش: 057-234-5678
-                </a>
-                <a
-                  href="https://wa.me/201063374834"
-                  className="bg-green-500 hover:bg-green-600 text-white px-8 py-3 rounded-lg font-bold text-lg transition-colors"
-                >
-                  واتساب مباشر
-                </a>
-              </div>
             </div>
           </div>
         </section>
@@ -287,20 +273,6 @@ export default function NewDamiettaCraneService({ jsonLd, serviceImages }: Crane
               لا تتردد! اتصل بنا الآن للحصول على أسرع وأأمن خدمة ونش
             </p>
             
-            <div className="flex flex-wrap justify-center gap-4">
-              <a
-                href="tel:+201063374834"
-                className="bg-white hover:bg-gray-100 text-orange-600 px-8 py-4 rounded-lg font-bold text-xl transition-colors"
-              >
-                اتصل فوراً: 057-234-5678
-              </a>
-              <a
-                href="https://wa.me/201063374834?text=احتاج%20خدمة%20ونش%20في%20دمياط%20الجديدة"
-                className="bg-green-500 hover:bg-green-600 text-white px-8 py-4 rounded-lg font-bold text-xl transition-colors"
-              >
-                واتساب للونش
-              </a>
-            </div>
           </div>
         </section>
       </div>

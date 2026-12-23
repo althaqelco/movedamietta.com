@@ -9,8 +9,6 @@ export const COMPANY_INFO = {
   nameEn: "Move Damietta Company", 
   url: "https://movedamietta.com",
   logo: "https://movedamietta.com/images/logo.webp",
-  phone: "+20 10 6337 4834",
-  whatsapp: "+20 10 6337 4834",
   email: "info@movedamietta.com",
   foundingDate: "2015-01-01",
   address: {
@@ -28,7 +26,6 @@ export const COMPANY_INFO = {
   socialProfiles: [
     "https://www.facebook.com/movedamietta",
     "https://www.instagram.com/movedamietta", 
-    "https://wa.me/201063374834",
     "https://maps.google.com/?cid=1176256325850218727"
   ],
   googlePlaceId: "0x14f9e3804f10fd33:0x1054820c72d9a0e7",
@@ -63,7 +60,7 @@ export function localBusinessLD(options: LocalBusinessOptions = {}) {
       "url": options.logo || COMPANY_INFO.logo,
     },
     "image": options.logo || COMPANY_INFO.logo,
-    "telephone": options.phone || COMPANY_INFO.phone,
+    ...(options.phone ? { "telephone": options.phone } : {}),
     "email": COMPANY_INFO.email,
     "foundingDate": COMPANY_INFO.foundingDate,
     "address": {
@@ -141,7 +138,6 @@ export function serviceLD(options: ServiceOptions) {
       "@type": "MovingCompany",
       "name": COMPANY_INFO.name,
       "url": COMPANY_INFO.url,
-      "telephone": COMPANY_INFO.phone,
       "address": {
         "@type": "PostalAddress",
         ...COMPANY_INFO.address,
